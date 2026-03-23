@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Carter | Portfolio</title>
+  <meta
+    name="description"
+    content="Responsive dark-themed portfolio website with projects, skills, about section, and contact form."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="home">
+      <nav class="navbar">
+        <a class="brand" href="#home">Alex Carter</a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend Developer / UI Builder / Problem Solver</p>
+          <h1>Designing fast, modern experiences for screens of every size.</h1>
+          <p class="hero-text">
+            I build polished web interfaces with thoughtful motion, clean code, and a sharp focus on responsive design.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Let's Talk</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <p class="hero-card-label">Currently Focused On</p>
+          <h2>Crafting portfolio sites, product landing pages, and clean front-end systems.</h2>
+          <div class="hero-metrics">
+            <div>
+              <strong>18+</strong>
+              <span>Projects shipped</span>
+            </div>
+            <div>
+              <strong>5</strong>
+              <span>Years learning by building</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <p class="section-tag">About</p>
+          <h2>Building interfaces that feel premium without losing clarity.</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I enjoy turning ideas into responsive websites that feel smooth, readable, and memorable. My workflow balances
+            design sensibility with practical front-end structure so every section works just as well on mobile as it does on desktop.
+          </p>
+          <p>
+            Whether I'm building a personal brand site or a product showcase, I focus on visual rhythm, accessibility, and interactions
+            that make a page feel alive without getting in the way.
+          </p>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading">
+          <p class="section-tag">Projects</p>
+          <h2>A few builds that represent my style and process.</h2>
+        </div>
+        <div class="card-grid">
+          <article class="project-card">
+            <span class="project-index">01</span>
+            <h3>Nova Studio</h3>
+            <p>A cinematic landing page for a creative agency with service highlights, testimonials, and fluid section transitions.</p>
+            <ul>
+              <li>Responsive layout system</li>
+              <li>Animated content reveal</li>
+              <li>Conversion-focused CTA design</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <span class="project-index">02</span>
+            <h3>Pulse Dashboard</h3>
+            <p>A dark analytics interface concept built around data cards, clean typography, and compact navigation patterns.</p>
+            <ul>
+              <li>Component-based visual structure</li>
+              <li>Mobile-friendly card stacking</li>
+              <li>High-contrast dashboard styling</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <span class="project-index">03</span>
+            <h3>Orbit Portfolio</h3>
+            <p>A personal site for a designer featuring case studies, skill highlights, and a contact flow that stays simple and direct.</p>
+            <ul>
+              <li>Single-page smooth navigation</li>
+              <li>Accessible form styling</li>
+              <li>Performance-first front-end setup</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-heading">
+          <p class="section-tag">Skills</p>
+          <h2>Tools and strengths I bring into each project.</h2>
+        </div>
+        <div class="skills-wrap">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Responsive Design</span>
+          <span>UI Animation</span>
+          <span>Accessibility</span>
+          <span>Git</span>
+          <span>Figma Handoff</span>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="section-tag">Contact</p>
+          <h2>Let's build something clean, bold, and useful.</h2>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <p>
+              If you want a portfolio, landing page, or front-end concept that feels modern and responsive from the start, send a message below.
+            </p>
+            <div class="contact-points">
+              <div>
+                <span>Email</span>
+                <strong>alexcarter@example.com</strong>
+              </div>
+              <div>
+                <span>Location</span>
+                <strong>Available Worldwide</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
